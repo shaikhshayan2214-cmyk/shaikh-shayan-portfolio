@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Shaikh Shayan | Personal Portfolio</title>
+
+  <meta name="description"
+    content="Explore the personal portfolio of Shaikh Shayan, an Artificial Intelligence and Data Science student from Mumbai, India.">
+
+  <meta name="theme-color" content="#0b0b12">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="#home" class="logo">SHAYAN<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#vision">Vision</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle"
+      aria-label="Toggle light and dark theme">
+      ☼
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero section" id="home">
+
+      <div class="hero-content reveal">
+
+        <div class="availability">
+          <span class="status-dot"></span>
+          STUDENT • EXPLORING • BUILDING
+        </div>
+
+        <p class="eyebrow">HELLO, WORLD. I'M</p>
+
+        <h1>
+          Shaikh<br>
+          <span class="gradient-text">Shayan.</span>
+        </h1>
+
+        <h2 class="hero-subtitle">
+          I'm an aspiring
+          <span id="typingText">Developer</span>
+          <span class="typing-cursor">|</span>
+        </h2>
+
+        <p class="hero-description">
+          A curious mind exploring the world of technology,
+          artificial intelligence, web development and design.
+          Learning today, building for tomorrow.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            Explore My Work ↗
+          </a>
+
+          <a href="#about" class="btn btn-outline">
+            Discover My Story
+          </a>
+        </div>
+
+        <div class="hero-location">
+          <span>⌖</span>
+          Mumbai, Maharashtra, India
+        </div>
+
+      </div>
+
+      <div class="hero-visual reveal">
+
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+
+        <div class="profile-card">
+          <div class="profile-top">
+            <span>PERSONAL PROFILE</span>
+            <span>01 / 01</span>
+          </div>
+
+          <div class="profile-monogram">S<span>.</span></div>
+
+          <h3>Shaikh Shayan</h3>
+
+          <p>Artificial Intelligence & Data Science</p>
+
+          <div class="profile-divider"></div>
+
+          <div class="profile-info">
+            <span>LOCATION</span>
+            <strong>Mumbai, India</strong>
+          </div>
+
+          <div class="profile-info">
+            <span>EDUCATION</span>
+            <strong>Bachelor's • First Year</strong>
+          </div>
+
+          <div class="profile-info">
+            <span>FOCUS</span>
+            <strong>Technology & Innovation</strong>
+          </div>
+        </div>
+
+        <div class="floating-tag tag-top">AI & TECHNOLOGY</div>
+        <div class="floating-tag tag-bottom">ALWAYS LEARNING ✦</div>
+
+      </div>
+
+      <div class="hero-scroll">
+        <span></span>
+        SCROLL TO EXPLORE
+      </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>A little about <span class="gradient-text">who I am.</span></h2>
+        <p>Beyond the name, here is the person and journey behind it.</p>
+      </div>
+
+      <div class="about-grid">
+
+        <div class="about-main glass-card reveal">
+          <span class="card-label">MY STORY</span>
+
+          <h3>Curiosity is where every great journey begins.</h3>
+
+          <p>
+            I'm Shaikh Shayan, a first-year Bachelor's student
+            pursuing Artificial Intelligence and Data Science
+            in Mumbai, Maharashtra, India.
+          </p>
+
+          <p>
+            I have completed my Class 10th and Class 12th education
+            and am now exploring the exciting world of technology.
+          </p>
+
+          <p>
+            I'm currently developing my knowledge of programming,
+            web technologies and UI/UX design. My goal is to
+            continuously improve, create meaningful projects
+            and build a strong professional identity.
+          </p>
+
+          <div class="about-tags">
+            <span>Curious Mind</span>
+            <span>Creative Thinking</span>
+            <span>Continuous Learning</span>
+          </div>
+        </div>
+
+        <div class="about-side reveal">
+
+          <div class="glass-card mini-card">
+            <span class="card-icon">⌖</span>
+            <span class="card-label">BASED IN</span>
+            <h3>Mumbai</h3>
+            <p>Maharashtra, India</p>
+          </div>
+
+          <div class="glass-card mini-card">
+            <span class="card-icon">✧</span>
+            <span class="card-label">CURRENTLY EXPLORING</span>
+            <h3>Technology</h3>
+            <p>AI, coding and creative design</p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 / EDUCATION</p>
+        <h2>My academic <span class="gradient-text">journey.</span></h2>
+        <p>Every stage is another step towards something bigger.</p>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-date">COMPLETED</span>
+            <h3>Class 10th</h3>
+            <p>Secondary School Education</p>
+            <span class="timeline-status">Successfully Completed</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-date">COMPLETED</span>
+            <h3>Class 12th</h3>
+            <p>Higher Secondary Education</p>
+            <span class="timeline-status">Successfully Completed</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot active-dot"></div>
+          <div class="timeline-card glass-card current-card">
+            <span class="timeline-date">CURRENTLY PURSUING</span>
+            <h3>Bachelor's Degree</h3>
+            <p>Artificial Intelligence and Data Science</p>
+            <span class="timeline-status current-status">
+              First Year • In Progress
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 / SKILLS & LEARNING</p>
+        <h2>Things I'm <span class="gradient-text">learning.</span></h2>
+        <p>Building my foundation one skill at a time.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card glass-card reveal">
+          <div class="skill-icon html-icon">5</div>
+          <h3>HTML</h3>
+          <p>Structuring modern web pages.</p>
+          <span class="skill-status">Currently Learning</span>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <div class="skill-icon css-icon">#</div>
+          <h3>CSS</h3>
+          <p>Creating beautiful web experiences.</p>
+          <span class="skill-status">Currently Learning</span>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <div class="skill-icon js-icon">JS</div>
+          <h3>JavaScript</h3>
+          <p>Making websites interactive.</p>
+          <span class="skill-status">Currently Learning</span>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <div class="skill-icon python-icon">Py</div>
+          <h3>Python</h3>
+          <p>Exploring programming and AI foundations.</p>
+          <span class="skill-status">Currently Learning</span>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <div class="skill-icon figma-icon">F</div>
+          <h3>Figma</h3>
+          <p>Exploring UI/UX and digital experiences.</p>
+          <span class="skill-status">Currently Learning</span>
+        </article>
+
+      </div>
+
+      <div class="learning-note glass-card reveal">
+        <span>✦</span>
+        <p>
+          These are my current learning areas, not claims of
+          professional mastery. The journey is still in progress.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">04 / MY WORK</p>
+        <h2>Ideas into <span class="gradient-text">reality.</span></h2>
+        <p>A growing collection of experiments, projects and creations.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card glass-card reveal">
+          <div class="project-visual project-one">
+            <span>01</span>
+            <div>WEB<br>DEVELOPMENT</div>
+          </div>
+
+          <div class="project-content">
+            <span class="project-type">WEB DEVELOPMENT</span>
+            <h3>My First Creations</h3>
+            <p>
+              A space for my HTML, CSS and JavaScript experiments
+              and future web development projects.
+            </p>
+            <span class="project-link">PROJECTS COMING SOON ↗</span>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal">
+          <div class="project-visual project-two">
+            <span>02</span>
+            <div>AI &<br>DATA SCIENCE</div>
+          </div>
+
+          <div class="project-content">
+            <span class="project-type">ARTIFICIAL INTELLIGENCE</span>
+            <h3>Exploring AI</h3>
+            <p>
+              A future collection of programming experiments,
+              data exploration and AI learning projects.
+            </p>
+            <span class="project-link">IN PROGRESS ↗</span>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal">
+          <div class="project-visual project-three">
+            <span>03</span>
+            <div>UI / UX<br>DESIGN</div>
+          </div>
+
+          <div class="project-content">
+            <span class="project-type">CREATIVE DESIGN</span>
+            <h3>Design Explorations</h3>
+            <p>
+              A growing collection of interface concepts,
+              visual ideas and Figma explorations.
+            </p>
+            <span class="project-link">COMING SOON ↗</span>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- FUTURE VISION -->
+    <section class="section vision-section" id="vision">
+
+      <div class="vision-content glass-card reveal">
+        <p class="eyebrow">05 / THE FUTURE</p>
+
+        <h2>
+          The best version<br>
+          of me is still <span class="gradient-text">in progress.</span>
+        </h2>
+
+        <p>
+          I believe in continuous learning, creative thinking
+          and using technology to build meaningful things.
+          My journey is just beginning.
+        </p>
+
+        <div class="vision-list">
+          <div><span>01</span> Build strong programming foundations</div>
+          <div><span>02</span> Explore Artificial Intelligence</div>
+          <div><span>03</span> Create meaningful real-world projects</div>
+          <div><span>04</span> Develop professional UI/UX skills</div>
+          <div><span>05</span> Grow into a skilled technology professional</div>
+        </div>
+
+        <div class="vision-footer">
+          <span>THINK BIG. START SMALL. KEEP BUILDING.</span>
+          <span>✦</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">06 / GET IN TOUCH</p>
+        <h2>Let's connect and <span class="gradient-text">grow.</span></h2>
+        <p>Open to learning, meaningful conversations and collaborations.</p>
+      </div>
+
+      <div class="contact-card glass-card reveal">
+
+        <h3>Have something interesting in mind?</h3>
+
+        <p>
+          Whether it's technology, creative ideas or a meaningful
+          conversation, I'd be happy to connect.
+        </p>
+
+       <a
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=shaikhshayan2214@gmail.com&su=Portfolio%20Website%20Feedback"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary">Send Me an Email</a>
+
+        <div class="social-links">
+          <a href="https://github.com/shaikhshayan2214-cmyk`"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+          <a href="https://linkedin.com/in/shaikh-shayan-874396456"
+             target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+          <a href="https://instagram.com/shkaskaan"
+             target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="logo">SHAYAN<span>.</span></a>
+
+    <p>Designed with curiosity. Built with ambition.</p>
+
+    <p>© <span id="year"></span> Shaikh Mohd Shayan. All rights reserved.</p>
+  </footer>
+
+  <!-- FLOATING VISITOR COUNTER -->
+  <aside class="visitor-counter" aria-label="Website visitor count">
+    <span class="visitor-icon">◉</span>
+    <div>
+      <strong id="visitorCount">Loading...</strong>
+      <small>VISITORS</small>
+    </div>
+  </aside>
+
+  <button id="backToTop" class="back-to-top"
+    aria-label="Back to top">↑</button>
+
+   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+   <script src="script.js"></script>
+</body>
+</html>
